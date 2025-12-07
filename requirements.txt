@@ -1,0 +1,20 @@
+#* Dependencias del proyecto:
+#* CORRE: pip install -r requirements.txt
+
+#? === Supabase y Backend ===
+supabase>=2.5.0       # Biblioteca cliente oficial de Supabase para Python
+python-dotenv==1.0.0  # Para gestionar variables de entorno del archivo .env
+websockets==14.2      # Versión compatible con websockets.asyncio requerido por supabase
+httpx==0.27.2         # Cliente HTTP compatible con supabase-py
+gotrue<2.9.1          # Versión que evita el error del argumento inesperado proxy
+
+#? === Interfaz Gráfica (GUI) ===
+customtkinter==5.2.2  # Biblioteca moderna para crear interfaces gráficas con Tkinter
+Pillow==10.4.0        # Procesamiento de imágenes (PIL) - para mostrar fotos de perfil
+
+#? === Networking ===
+requests==2.32.3      # Para hacer peticiones HTTP (descargar imágenes desde URLs)
+
+
+# NOTA: tkinter viene incluido con Python, no necesita instalación
+# Los módulos estándar (re, os, json, etc.) tampoco requieren instalación

@@ -1,0 +1,64 @@
+# .gitignore
+
+# ------------------------------------
+# 1. Archivos de Entorno (SECRETO)
+# ------------------------------------
+.env
+.flaskenv
+*.secret
+
+# ------------------------------------
+# 2. Directorios de Python
+# ------------------------------------
+# Directorios de entornos virtuales
+venv/
+env/
+.venv/
+.python-version
+
+# Archivos de caché y compilados
+__pycache__/
+*.pyc
+*.pyo
+*~
+.ipynb_checkpoints
+
+# ------------------------------------
+# 3. Directorios de Build/Distribución
+# ------------------------------------
+dist/
+build/
+*.egg-info/
+htmlcov/
+.nox/
+
+# ------------------------------------
+# 4. Bases de Datos y Logs
+# ------------------------------------
+# Si usas una base de datos local (SQLite, etc.)
+*.db
+*.sqlite
+/db.sqlite3
+
+# Archivos de log
+log.txt
+*.log
+
+# ------------------------------------
+# 5. Específicos de IDEs
+# ------------------------------------
+# PyCharm / IntelliJ
+.idea/
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints
+
+# ------------------------------------
+# 6. Específicos de Supabase (si generas archivos locales)
+# ------------------------------------
+# Si usas el CLI de Supabase para generar archivos locales de configuración o migraciones
+# (Ajusta según tu configuración específica de Supabase)
+supabase/
